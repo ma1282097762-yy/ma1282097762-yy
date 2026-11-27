@@ -16,6 +16,7 @@
 
 | 项目 | 内容 |
 | :--- | :--- |
+| **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | AI 影像创作工作台。输入故事灵感或商品卖点，逐步确认剧本、分镜和画面，生成剧情短片、漫剧或商品广告。也支持单独制作商品海报。 |
 | **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 通过分端体验、五层分析与实测取证，梳理 AI 产品的设计和能力。 |
 | **[拾要 · 文章精读](https://github.com/ma1282097762-yy/article-essence-studio)** | 文章精读页面与可复用 Skill，让阅读、整理和分享更有条理。 |
 | **[懂车帝 3D 展示](https://github.com/ma1282097762-yy/dongchedi-3d-showcase)** | 将车型、灯光与场景融入网页，探索沉浸式展示体验。 |
