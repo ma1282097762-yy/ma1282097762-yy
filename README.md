@@ -16,6 +16,7 @@
 
 | 项目 | 内容 |
 | :--- | :--- |
+| **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 在本机通过对话梳理 Agent 产品想法，形成需求文档和开发方案。可以试玩原型、导出交接包，也可以检查现有项目与目标之间的差距。 |
 | **[Noova.ai](https://github.com/ma1282097762-yy/Noova.ai)** | macOS 上的 AI 游戏创作工作台。用文字描述玩法，配上参考图，就能制作 Web 或 Godot 4 游戏。可以在工作台里试玩、调整手感，把游戏保存在本机继续打磨。 |
 | **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | AI 影像创作工作台。输入故事灵感或商品卖点，逐步确认剧本、分镜和画面，生成剧情短片、漫剧或商品广告。也支持单独制作商品海报。 |
 | **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 通过分端体验、五层分析与实测取证，梳理 AI 产品的设计和能力。 |
