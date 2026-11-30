@@ -2,9 +2,9 @@
 
 # 马超越
 
-**AI 产品经理** · 产品研究 / Agent 工作流 / 交互体验
+**AI 产品经理** · AI 游戏创作 / 影像创作工具 / Agent 产品设计
 
-把想法，变成体验。<br>探索 AI 产品与 Agent 工作流，也把好奇变成可体验的作品。
+我在做 Noova.ai，让创作者在 Mac 上把一段玩法描述做成能亲手试玩的游戏。
 
 <a href="https://ma1282097762-yy.github.io/"><img src="assets/profile-site.svg" alt="个人网站：查看我的网站" width="32%"></a> <a href="https://github.com/ma1282097762-yy?tab=repositories"><img src="assets/profile-work.svg" alt="项目与实践：浏览我的项目" width="32%"></a> <a href="https://github.com/ma1282097762-yy/ma1282097762-yy/blob/main/assets/wechat-qrcode.jpg"><img src="assets/profile-wechat.svg" alt="微信公众号：点击查看二维码" width="32%"></a>
 
@@ -12,37 +12,32 @@
 
 ---
 
-## 项目与作品
+## 主要项目
+
+| 项目 | 可以用它做什么 |
+| --- | --- |
+| **[Noova.ai](https://github.com/ma1282097762-yy/Noova.ai)** · 主项目 | 在 macOS 上用文字描述玩法，制作 Web 或 Godot 4 游戏。直接试玩，调整手感，再把游戏保存在本机。 |
+| **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | 从故事或商品卖点出发，逐步确认剧本、分镜和画面，做成剧情短片、漫剧或商品广告。 |
+| **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 通过对话梳理产品需求，在本机试玩原型，再把需求文档和开发方案一起交给开发者。 |
+| **[饭饭之交](https://github.com/ma1282097762-yy/fanfan-zhijiao)** | 输入冰箱里的食材、用餐人数和做饭时间，选一道快手家常菜，看看还缺什么、每样放多少。 |
+
+## 关于我
+
+我是马超越，一名 AI 产品经理。目前花心思最多的是 Noova.ai。做游戏时，光看一段玩法说明，很难判断操作手感。把试玩放进创作工作台，创作者就能边玩边决定下一版改哪里。
+
+这也是我设计其他工具时关心的问题。在织影里，创作者可以看完分镜再决定怎么拍。在灵感方舟里，产品想法可以先做成原型，试过再交接。做饭饭之交时，我从一个更小的问题入手：下班回家，手头这些食材能做什么？
+
+**关注方向**　`AI 游戏创作` `生成式影像` `Agent 工作流` `原型验证` `个性化推荐`
+
+## 其他项目与实践
 
 | 项目 | 内容 |
-| :--- | :--- |
-| **[Noova.ai](https://github.com/ma1282097762-yy/Noova.ai)** | macOS 上的 AI 游戏创作工作台。用文字描述玩法，配上参考图，就能制作 Web 或 Godot 4 游戏。可以在工作台里试玩、调整手感，把游戏保存在本机继续打磨。 |
-| **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 在本机通过对话梳理 Agent 产品想法，形成需求文档和开发方案。可以试玩原型、导出交接包，也可以检查现有项目与目标之间的差距。 |
-| **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | AI 影像创作工作台。输入故事灵感或商品卖点，逐步确认剧本、分镜和画面，生成剧情短片、漫剧或商品广告。也支持单独制作商品海报。 |
-| **[饭饭之交](https://github.com/ma1282097762-yy/fanfan-zhijiao)** | 给下班后做饭的人推荐一道家常菜。输入手头食材、人数和可用时间，查看用量、做法和还需购买的食材；喜欢的菜可以收藏，换设备也能接着看。 |
+| --- | --- |
+| **[氢能研究报告生成 Agent](https://github.com/ma1282097762-yy/hydrogen-report-agent)** | 面向氢能领域的研究报告生成工具。 |
 | **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 通过分端体验、五层分析与实测取证，梳理 AI 产品的设计和能力。 |
 | **[拾要 · 文章精读](https://github.com/ma1282097762-yy/article-essence-studio)** | 文章精读页面与可复用 Skill，让阅读、整理和分享更有条理。 |
 | **[懂车帝 3D 展示](https://github.com/ma1282097762-yy/dongchedi-3d-showcase)** | 将车型、灯光与场景融入网页，探索沉浸式展示体验。 |
 | **[个人网站](https://github.com/ma1282097762-yy/ma1282097762-yy.github.io)** | 集中记录项目、文章与探索的个人空间。 |
-
-[查看全部公开仓库的最近更新 →](https://github.com/ma1282097762-yy?tab=repositories&sort=updated)
-
-## Skill & Workflow
-
-| 项目 | 内容 |
-| :--- | :--- |
-| **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 以分端体验、五层分析和实测取证的方式研究 AI 产品。 |
-| **[文章精读 Skill](https://github.com/ma1282097762-yy/article-essence-studio)** | 将文章内容整理为结构化精读稿，作为拾要项目的一部分。 |
-
-## 关于我
-
-我是马超越，一名 AI 产品经理。<br>
-关注 AI 产品研究、Agent 工作流与交互体验，<br>
-从产品拆解到交互原型，在实践中记录思考。
-
-**关注方向**　`AI 产品研究` `产品拆解` `Agent Skills` `文章精读` `交互体验` `3D 展示`
-
-**项目中使用与探索**　`HTML` `CSS` `JavaScript` `Three.js` `GitHub Pages`
 
 ## 文章与观察
 
