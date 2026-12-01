@@ -16,23 +16,23 @@
 
 | 作品 | 产品方向 |
 | --- | --- |
-| **[Noova.ai](https://github.com/ma1282097762-yy/Noova.ai)** | 在 Mac 上用文字描述玩法，制作 Web 或 Godot 4 游戏，边试玩边调整手感。 |
-| **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | 从剧本、分镜到画面，逐步审核并制作剧情短片、漫剧或商品广告。 |
-| **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 通过对话梳理产品需求，在本机试玩原型，再导出开发交接包。 |
-| **[饭饭之交](https://github.com/ma1282097762-yy/fanfan-zhijiao)** | 按食材、人数和做饭时间推荐家常菜，列出用量、做法和需要补买的食材。 |
-| **[氢能研究报告生成 Agent](https://github.com/ma1282097762-yy/hydrogen-report-agent)** | 面向氢能研究场景生成行业报告。 |
-| **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 通过分端体验和实测记录，拆解 AI 产品的交互流程与能力。 |
-| **[拾要 · 文章精读](https://github.com/ma1282097762-yy/article-essence-studio)** | 在浏览器里提炼文章要点，也可用配套 Skill 整理结构化精读稿。 |
-| **[懂车帝 3D 展示](https://github.com/ma1282097762-yy/dongchedi-3d-showcase)** | 在网页中结合车型、灯光与场景，呈现可交互的 3D 汽车展示。 |
-| **[个人网站](https://github.com/ma1282097762-yy/ma1282097762-yy.github.io)** | 浏览我的作品、文章与产品观察。 |
+| **[Noova.ai](https://github.com/ma1282097762-yy/Noova.ai)** | 面向 macOS 的 AI 游戏创作工作台。用文字和参考图描述玩法，制作 Web 或 Godot 4 游戏，在本机试玩、调整操作手感并保存版本。 |
+| **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | 给短片、漫剧和商品广告创作者的 AI 影像工作台。从故事梗概或商品卖点起步，逐步确认剧本、分镜和画面，也可以单独制作商品海报。 |
+| **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 把还在讨论中的 Agent 产品想法整理成需求文档和开发方案。在本机试过原型后，可以导出交接包，让开发者了解要做什么、原型如何运作。 |
+| **[饭饭之交](https://github.com/ma1282097762-yy/fanfan-zhijiao)** | 为下班后做饭的人推荐快手家常菜。按已有食材、用餐人数和可用时间查看做法与采购清单，喜欢的菜谱可以收藏，换台设备也能接着看。 |
+| **[氢能研究报告生成 Agent](https://github.com/ma1282097762-yy/hydrogen-report-agent)** | 聚焦氢能行业研究，把研究报告的写作过程整理成专门的 Agent 工作流，用于生成行业报告初稿。 |
+| **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 从实际操作入手，按端记录用户路径、界面反馈和可验证的能力，再用五层框架梳理产品设计与 Agent 的分工。 |
+| **[拾要 · 文章精读](https://github.com/ma1282097762-yy/article-essence-studio)** | 提供浏览器本地文章提炼工具和可复用的精读 Skill，梳理作者的论点与论据，把长文整理成便于回看和分享的阅读笔记。 |
+| **[懂车帝 3D 展示](https://github.com/ma1282097762-yy/dongchedi-3d-showcase)** | 把车型、灯光和场景放进可交互的 3D 网页，探索汽车在线展示中，模型细节和整体观感如何随观看角度变化。 |
+| **[个人网站](https://github.com/ma1282097762-yy/ma1282097762-yy.github.io)** | 把项目、文章和联系方式放在同一个入口。可以从作品介绍跳到对应仓库，也可以沿着文章了解我对 AI 产品与模型选择的思考。 |
 
 [查看仓库的最近更新 →](https://github.com/ma1282097762-yy?tab=repositories&sort=updated)
 
 ## 关于我
 
-做游戏工具时，我关心写下玩法的人要走几步才能试玩第一局。做影像工具时，我想给创作者留一个改分镜的机会，趁画面还没生成。
+我叫马超越，做 AI 产品。拿到一个新工具，我最想知道的是，带着一件真想做的事进去，能走到哪一步。游戏好不好玩，要自己上手才知道；一段分镜合不合适，也得让写故事的人看过、改过。这些体验会影响我怎么设计自己的工具。
 
-我也喜欢拆产品、读长文。遇到值得再用一次的方法，就把它整理成工具。
+我也喜欢把目光放回日常。读完一篇长文，过几天还能不能找到最有启发的那段？下班打开冰箱，手边的食材够不够做顿饭？拾要和饭饭之交，就围绕这样的小问题展开。
 
 **关注方向**　`AI 创作工具` `Agent 工作流` `产品研究` `交互原型` `日常应用`
 
