@@ -20,6 +20,7 @@
 | **[织影 Agent](https://github.com/ma1282097762-yy/zhiying-agent)** | 给短片、漫剧和商品广告创作者的 AI 影像工作台。从故事梗概或商品卖点起步，逐步确认剧本、分镜和画面，也可以单独制作商品海报。 |
 | **[灵感方舟 · Agent 工坊](https://github.com/ma1282097762-yy/inspiration-ark)** | 把还在讨论中的 Agent 产品想法整理成需求文档和开发方案。在本机试过原型后，可以导出交接包，让开发者了解要做什么、原型如何运作。 |
 | **[饭饭之交](https://github.com/ma1282097762-yy/fanfan-zhijiao)** | 为下班后做饭的人推荐快手家常菜。按已有食材、用餐人数和可用时间查看做法与采购清单，喜欢的菜谱可以收藏，换台设备也能接着看。 |
+| **[浮想 FLOAT · 商品创意摄影棚](https://github.com/ma1282097762-yy/float-product-studio)** | 上传商品图并描述创意，选择比例、场景和数量，通过 Dify 生成商品摄影图。支持邮箱登录、私有作品库和图片下载。 |
 | **[氢能研究报告生成 Agent](https://github.com/ma1282097762-yy/hydrogen-report-agent)** | 聚焦氢能行业研究，把研究报告的写作过程整理成专门的 Agent 工作流，用于生成行业报告初稿。 |
 | **[AI 产品拆解 Skill](https://github.com/ma1282097762-yy/ai-product-teardown)** | 从实际操作入手，按端记录用户路径、界面反馈和可验证的能力，再用五层框架梳理产品设计与 Agent 的分工。 |
 | **[拾要 · 文章精读](https://github.com/ma1282097762-yy/article-essence-studio)** | 提供浏览器本地文章提炼工具和可复用的精读 Skill，梳理作者的论点与论据，把长文整理成便于回看和分享的阅读笔记。 |
